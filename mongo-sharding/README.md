@@ -2,7 +2,7 @@
 
 ## Как запустить
 
-Запускаем mongodb и приложение
+Запускаем MongoDB и приложение
 
 ```shell
 docker compose up -d
