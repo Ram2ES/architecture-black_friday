@@ -2,17 +2,17 @@
 
 ## Как запустить
 
-Запускаем mongodb и приложение
+## Как запустить
+- Переходим в папку sharding-repl-cache
+Запускаем MongoDB шардированный кластер с репликацией, Redis и приложение:
 
 ```shell
 docker compose up -d
 ```
 
-Заполняем mongodb данными
+Mongodb автоматически заполнится данными из скрипта выполнением скрипта ./scripts/mongo-init.sh, указанным в docker compose.
 
-```shell
-./scripts/mongo-init.sh
-```
+[Подробная инструкция](./sharding-repl-cache/README.md)
 
 ## Как проверить
 
